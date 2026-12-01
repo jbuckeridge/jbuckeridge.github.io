@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-15T04:21:07.987Z",
+  "lastUpdated": "2026-12-01T13:42:30.103Z",
   "orcidId": "0000-0002-2537-5082",
   "publications": [
     {
@@ -89,7 +89,7 @@
       ],
       "volume": "13",
       "issue": "9",
-      "pages": null
+      "pages": "091105"
     },
     {
       "title": "Surface-Driven Electron Localization and Defect Heterogeneity in Ceria",
@@ -192,7 +192,7 @@
       ],
       "volume": "135",
       "issue": "40",
-      "pages": null
+      "pages": "e202308411"
     },
     {
       "title": "Bulk and Surface Contributions to Ionisation Potentials of Metal Oxides",
@@ -265,7 +265,7 @@
       ],
       "volume": "11",
       "issue": "8",
-      "pages": null
+      "pages": "080701"
     },
     {
       "title": "Quantum computing and materials science: A practical guide to applying quantum annealing to the configurational analysis of materials",
@@ -284,7 +284,7 @@
       ],
       "volume": "133",
       "issue": "22",
-      "pages": null
+      "pages": "221102"
     },
     {
       "title": "Insight into the Fergusonite–Scheelite Phase Transition of ABO4-Type Oxides by Density Functional Theory: A Case Study of the Subtleties of the Ground State of BiVO4",
@@ -483,7 +483,7 @@
       ],
       "volume": "3",
       "issue": "5",
-      "pages": null
+      "pages": "051601"
     },
     {
       "title": "Equilibrium point defect and charge carrier concentrations in a material determined through calculation of the self-consistent Fermi energy",
@@ -516,7 +516,7 @@
       ],
       "volume": "100",
       "issue": "3",
-      "pages": null
+      "pages": "035207"
     },
     {
       "title": "Deep vs shallow nature of oxygen vacancies and consequent n-type carrier concentrations in transparent conducting oxides",
@@ -540,7 +540,7 @@
       ],
       "volume": "2",
       "issue": "5",
-      "pages": null
+      "pages": "054604"
     },
     {
       "title": "Defect Engineering of Earth-Abundant Solar Absorbers BiSI and BiSeI",
@@ -618,7 +618,7 @@
       ],
       "volume": "112",
       "issue": "26",
-      "pages": null
+      "pages": "262104"
     },
     {
       "title": "Thermodynamically accessible titanium clusters TiN, N = 2–32",
@@ -814,7 +814,7 @@
       ],
       "volume": "109",
       "issue": "13",
-      "pages": null
+      "pages": "132104"
     },
     {
       "title": "Bulk electronic, elastic, structural, and dielectric properties of the Weyl semimetal TaAs",
@@ -832,7 +832,7 @@
       ],
       "volume": "93",
       "issue": "12",
-      "pages": null
+      "pages": "125205"
     },
     {
       "title": "Computational Modeling of Inorganic Nanomaterials",
@@ -882,7 +882,7 @@
       ],
       "volume": "93",
       "issue": "15",
-      "pages": null
+      "pages": "155123"
     },
     {
       "title": "Nonstoichiometry and Weyl fermionic behavior in TaAs",
@@ -900,7 +900,7 @@
       ],
       "volume": "94",
       "issue": "18",
-      "pages": null
+      "pages": "180101"
     },
     {
       "title": "One-Dimensional Nanosystems",
@@ -985,7 +985,7 @@
       ],
       "volume": "107",
       "issue": "23",
-      "pages": null
+      "pages": "231605"
     },
     {
       "title": "Comment on \"Determination of the Nitrogen Vacancy as a Shallow Compensating Center in GaN Doped with Divalent Metals\" Reply",
@@ -1111,7 +1111,7 @@
       ],
       "volume": "89",
       "issue": "11",
-      "pages": null
+      "pages": "115320"
     },
     {
       "title": "Double bubbles: a new structural motif for enhanced electron-hole separation in solids",
@@ -1173,7 +1173,7 @@
       ],
       "volume": "89",
       "issue": "1",
-      "pages": null
+      "pages": "014107"
     },
     {
       "title": "Understanding doping anomalies in degenerate p-type semiconductor LaCuOSe",
@@ -1239,7 +1239,7 @@
       ],
       "volume": "87",
       "issue": "21",
-      "pages": null
+      "pages": "214304"
     },
     {
       "title": "Growth and properties of GaSbBi alloys",
@@ -1256,13 +1256,13 @@
         "Yu, K. M.",
         "Scanlon, D. O.",
         "Buckeridge, J.",
-        "Jones, T. S.",
+        "Jones, T.",
         "Ashwin, M. J.",
         "Veal, T. D."
       ],
       "volume": "103",
       "issue": "14",
-      "pages": null
+      "pages": "142106"
     },
     {
       "title": "Limits to Doping of Wide Band Gap Semiconductors",
@@ -1323,7 +1323,7 @@
       ],
       "volume": "84",
       "issue": "14",
-      "pages": null
+      "pages": "144120"
     },
     {
       "title": "Nitrogen composition dependence of electron effective mass in GaAs1-xNx",
@@ -1346,7 +1346,7 @@
       ],
       "volume": "82",
       "issue": "12",
-      "pages": null
+      "pages": "125203"
     },
     {
       "title": "Nitrogen composition dependence of electron effective mass in GaAs1-xNx (vol 82, art no 125203, 2010)",
@@ -1369,7 +1369,7 @@
       ],
       "volume": "82",
       "issue": "15",
-      "pages": null
+      "pages": "159903"
     },
     {
       "title": "Vibrational signature of the Si-N defect in Si-doped GaNxAs1-x",
@@ -1403,7 +1403,7 @@
       ],
       "volume": "79",
       "issue": "15",
-      "pages": null
+      "pages": "153201"
     }
   ]
 }
