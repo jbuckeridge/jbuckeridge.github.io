@@ -1,36 +1,36 @@
 {
-  "lastUpdated": "2026-11-15T05:30:41.036Z",
+  "lastUpdated": "2026-12-01T14:59:52.293Z",
   "orcidId": "0000-0002-2537-5082",
-  "totalWorks": 82,
+  "totalWorks": 81,
   "collaborators": [
     {
       "name": "C. Richard A. Catlow",
       "institute": "University College London",
-      "papersCount": 46,
+      "papersCount": 45,
       "openAlexId": "https://openalex.org/A5042572313"
     },
     {
       "name": "Alexey A. Sokol",
       "institute": "University College London",
-      "papersCount": 40,
+      "papersCount": 39,
       "openAlexId": "https://openalex.org/A5017393061"
     },
     {
       "name": "David O. Scanlon",
       "institute": "University College London",
-      "papersCount": 31,
+      "papersCount": 30,
       "openAlexId": "https://openalex.org/A5017503270"
     },
     {
       "name": "Scott M. Woodley",
       "institute": "University College London",
-      "papersCount": 24,
+      "papersCount": 23,
       "openAlexId": "https://openalex.org/A5090515130"
     },
     {
       "name": "Aron Walsh",
       "institute": "University of Bath",
-      "papersCount": 21,
+      "papersCount": 20,
       "openAlexId": "https://openalex.org/A5035797693"
     },
     {
@@ -58,22 +58,16 @@
       "openAlexId": "https://openalex.org/A5034641351"
     },
     {
-      "name": "Andrew James Logsdail",
-      "institute": "University College London",
-      "papersCount": 7,
-      "openAlexId": "https://openalex.org/A5064011663"
+      "name": "Paul Sherwood",
+      "institute": "Daresbury Laboratory",
+      "papersCount": 8,
+      "openAlexId": "https://openalex.org/A5090899548"
     },
     {
       "name": "Lei Zhu",
       "institute": "University College London",
       "papersCount": 7,
       "openAlexId": "https://openalex.org/A5025820671"
-    },
-    {
-      "name": "Paul Sherwood",
-      "institute": "Daresbury Laboratory",
-      "papersCount": 7,
-      "openAlexId": "https://openalex.org/A5090899548"
     },
     {
       "name": "Stephen Fahy",
@@ -88,10 +82,10 @@
       "openAlexId": "https://openalex.org/A5023620551"
     },
     {
-      "name": "Chiara Gattinoni",
-      "institute": "King's College London",
+      "name": "Andrew James Logsdail",
+      "institute": "University College London",
       "papersCount": 6,
-      "openAlexId": "https://openalex.org/A5005638170"
+      "openAlexId": "https://openalex.org/A5064011663"
     },
     {
       "name": "Matthew R. Farrow",
@@ -114,8 +108,14 @@
     {
       "name": "Aritra Roy",
       "institute": "London South Bank University",
-      "papersCount": 4,
+      "papersCount": 5,
       "openAlexId": "https://openalex.org/A5102839920"
+    },
+    {
+      "name": "Chiara Gattinoni",
+      "institute": "King's College London",
+      "papersCount": 5,
+      "openAlexId": "https://openalex.org/A5005638170"
     },
     {
       "name": "Benjamin A. D. Williamson",
@@ -136,28 +136,10 @@
       "openAlexId": "https://openalex.org/A5065717997"
     },
     {
-      "name": "Enrico Grisan",
-      "institute": "London South Bank University",
-      "papersCount": 4,
-      "openAlexId": "https://openalex.org/A5022937331"
-    },
-    {
-      "name": "Keith T. Butler",
-      "institute": "University of Bath",
-      "papersCount": 4,
-      "openAlexId": "https://openalex.org/A5039665389"
-    },
-    {
       "name": "Robert G. Palgrave",
       "institute": "University College London",
       "papersCount": 4,
       "openAlexId": "https://openalex.org/A5056443409"
-    },
-    {
-      "name": "Stephen Andrew Shevlin",
-      "institute": "University College London",
-      "papersCount": 4,
-      "openAlexId": "https://openalex.org/A5010058833"
     },
     {
       "name": "Çağlıyan Kurdak",
@@ -178,6 +160,12 @@
       "openAlexId": "https://openalex.org/A5077559707"
     },
     {
+      "name": "Enrico Grisan",
+      "institute": "London South Bank University",
+      "papersCount": 3,
+      "openAlexId": "https://openalex.org/A5022937331"
+    },
+    {
       "name": "Felicity H. Taylor",
       "institute": "University College London",
       "papersCount": 3,
@@ -190,7 +178,13 @@
       "openAlexId": "https://openalex.org/A5059814020"
     },
     {
-      "name": "M. J. Ashwin",
+      "name": "Keith T. Butler",
+      "institute": "University of Bath",
+      "papersCount": 3,
+      "openAlexId": "https://openalex.org/A5039665389"
+    },
+    {
+      "name": "Mark John Ashwin",
       "institute": "University of Warwick",
       "papersCount": 3,
       "openAlexId": "https://openalex.org/A5080535438"
@@ -220,6 +214,12 @@
       "openAlexId": "https://openalex.org/A5003682455"
     },
     {
+      "name": "Stephen Andrew Shevlin",
+      "institute": "University College London",
+      "papersCount": 3,
+      "openAlexId": "https://openalex.org/A5010058833"
+    },
+    {
       "name": "T. Dannecker",
       "institute": "University College Cork",
       "papersCount": 3,
@@ -233,7 +233,7 @@
     },
     {
       "name": "Zijuan Xie",
-      "institute": "Southern University of Science and Technology",
+      "institute": "Harbin Institute of Technology",
       "papersCount": 3,
       "openAlexId": "https://openalex.org/A5034441438"
     },
@@ -328,6 +328,12 @@
       "openAlexId": "https://openalex.org/A5007394105"
     },
     {
+      "name": "Viv M. Kendon",
+      "institute": "University of Strathclyde",
+      "papersCount": 2,
+      "openAlexId": "https://openalex.org/A5025637911"
+    },
+    {
       "name": "Wojciech M. Linhart",
       "institute": "University of Liverpool",
       "papersCount": 2,
@@ -398,18 +404,6 @@
       "institute": "Université Grenoble Alpes",
       "papersCount": 1,
       "openAlexId": "https://openalex.org/A5029142289"
-    },
-    {
-      "name": "Aritra Roy",
-      "institute": "London South Bank University",
-      "papersCount": 1,
-      "openAlexId": "https://openalex.org/A5137646023"
-    },
-    {
-      "name": "Aritra Roy",
-      "institute": "University of Kent",
-      "papersCount": 1,
-      "openAlexId": "https://openalex.org/A5129355884"
     },
     {
       "name": "Atsushi Togo",
@@ -508,6 +502,12 @@
       "openAlexId": "https://openalex.org/A5108728411"
     },
     {
+      "name": "George Parris",
+      "institute": "London South Bank University",
+      "papersCount": 1,
+      "openAlexId": "https://openalex.org/A5163019908"
+    },
+    {
       "name": "Haomiao Cheng",
       "institute": "University of Michigan",
       "papersCount": 1,
@@ -517,7 +517,7 @@
       "name": "Harald Haas",
       "institute": "University of Cambridge",
       "papersCount": 1,
-      "openAlexId": "https://openalex.org/A5106486675"
+      "openAlexId": "https://openalex.org/A5074320996"
     },
     {
       "name": "Hasani Richard Chauke",
@@ -748,6 +748,12 @@
       "openAlexId": "https://openalex.org/A5048261445"
     },
     {
+      "name": "Nils Christian Stensethb",
+      "institute": "",
+      "papersCount": 1,
+      "openAlexId": "https://openalex.org/A5147631620"
+    },
+    {
       "name": "O Scanlon David",
       "institute": "",
       "papersCount": 1,
@@ -793,7 +799,7 @@
       "name": "Ranga R. Arnepalli",
       "institute": "Applied Materials (United States)",
       "papersCount": 1,
-      "openAlexId": "https://openalex.org/A5158378584"
+      "openAlexId": "https://openalex.org/A5158349979"
     },
     {
       "name": "Robert Jan Visser",
@@ -922,10 +928,10 @@
       "openAlexId": "https://openalex.org/A5079670006"
     },
     {
-      "name": "T. S. Jones",
+      "name": "T.S. Jones",
       "institute": "University of Warwick",
       "papersCount": 1,
-      "openAlexId": "https://openalex.org/A5013729074"
+      "openAlexId": "https://openalex.org/A5108485527"
     },
     {
       "name": "Tadafumi Adschiri",
@@ -956,18 +962,6 @@
       "institute": "University of Limpopo",
       "papersCount": 1,
       "openAlexId": "https://openalex.org/A5071069295"
-    },
-    {
-      "name": "Viv M. Kendon",
-      "institute": "University of Strathclyde",
-      "papersCount": 1,
-      "openAlexId": "https://openalex.org/A5025637911"
-    },
-    {
-      "name": "Vivien Kendon",
-      "institute": "University of Strathclyde",
-      "papersCount": 1,
-      "openAlexId": "https://openalex.org/A5147407955"
     },
     {
       "name": "Vladimir V. Gusev",
