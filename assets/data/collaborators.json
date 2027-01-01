@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T18:55:18.221Z",
+  "lastUpdated": "2027-01-01T05:53:52.746Z",
   "orcidId": "0000-0002-2537-5082",
   "totalWorks": 82,
   "collaborators": [
@@ -46,7 +46,7 @@
       "openAlexId": "https://openalex.org/A5043608187"
     },
     {
-      "name": "You Lü",
+      "name": "You Ming Lu",
       "institute": "Daresbury Laboratory",
       "papersCount": 11,
       "openAlexId": "https://openalex.org/A5075439339"
@@ -184,7 +184,7 @@
       "openAlexId": "https://openalex.org/A5059814020"
     },
     {
-      "name": "Keith T. Butler",
+      "name": "Keith Tobias Butler",
       "institute": "University of Bath",
       "papersCount": 3,
       "openAlexId": "https://openalex.org/A5039665389"
@@ -208,7 +208,7 @@
       "openAlexId": "https://openalex.org/A5014450167"
     },
     {
-      "name": "R. S. Goldman",
+      "name": "Rachel S. Goldman",
       "institute": "University of Michigan",
       "papersCount": 3,
       "openAlexId": "https://openalex.org/A5025433894"
@@ -292,13 +292,13 @@
       "openAlexId": "https://openalex.org/A5002851909"
     },
     {
-      "name": "K. Durose",
+      "name": "Ken Durose",
       "institute": "University of Liverpool",
       "papersCount": 2,
       "openAlexId": "https://openalex.org/A5041888871"
     },
     {
-      "name": "M. R. Correia",
+      "name": "Maria Rosário Correia",
       "institute": "University of Aveiro",
       "papersCount": 2,
       "openAlexId": "https://openalex.org/A5056657768"
@@ -343,7 +343,7 @@
       "name": "Yu Sui",
       "institute": "Harbin Institute of Technology",
       "papersCount": 2,
-      "openAlexId": "https://openalex.org/A5012290941"
+      "openAlexId": "https://openalex.org/A5035339024"
     },
     {
       "name": "Abdullah M. Alotaibi",
@@ -364,7 +364,7 @@
       "openAlexId": "https://openalex.org/A5044578755"
     },
     {
-      "name": "Alin M. Elena",
+      "name": "Alin Marin Elena",
       "institute": "Daresbury Laboratory",
       "papersCount": 1,
       "openAlexId": "https://openalex.org/A5113068232"
@@ -407,7 +407,7 @@
     },
     {
       "name": "Antonio J. Riquelme",
-      "institute": "Université Grenoble Alpes",
+      "institute": "Institut polytechnique de Grenoble",
       "papersCount": 1,
       "openAlexId": "https://openalex.org/A5029142289"
     },
@@ -502,16 +502,16 @@
       "openAlexId": "https://openalex.org/A5041874760"
     },
     {
-      "name": "G. Jones",
-      "institute": "Phasecraft Ltd. (United Kingdom)",
-      "papersCount": 1,
-      "openAlexId": "https://openalex.org/A5108728411"
-    },
-    {
       "name": "George Parris",
       "institute": "London South Bank University",
       "papersCount": 1,
       "openAlexId": "https://openalex.org/A5163019908"
+    },
+    {
+      "name": "Glenn Jones",
+      "institute": "Phasecraft Ltd. (United Kingdom)",
+      "papersCount": 1,
+      "openAlexId": "https://openalex.org/A5108728411"
     },
     {
       "name": "Haomiao Cheng",
@@ -706,7 +706,7 @@
       "openAlexId": "https://openalex.org/A5054755054"
     },
     {
-      "name": "Matthew O. Blunt",
+      "name": "Matthew Oliver Blunt",
       "institute": "University College London",
       "papersCount": 1,
       "openAlexId": "https://openalex.org/A5007924175"
@@ -754,10 +754,10 @@
       "openAlexId": "https://openalex.org/A5048261445"
     },
     {
-      "name": "Nils Christian Stensethb",
+      "name": "Nils Chr. Stenseth",
       "institute": "",
       "papersCount": 1,
-      "openAlexId": "https://openalex.org/A5147631620"
+      "openAlexId": "https://openalex.org/A5063347762"
     },
     {
       "name": "O Scanlon David",
@@ -886,7 +886,7 @@
       "openAlexId": "https://openalex.org/A5015354276"
     },
     {
-      "name": "Stephen C. Parker",
+      "name": "Stephen Charles Parker",
       "institute": "University of Bath",
       "papersCount": 1,
       "openAlexId": "https://openalex.org/A5034104657"
@@ -1034,6 +1034,12 @@
       "institute": "",
       "papersCount": 1,
       "openAlexId": "https://openalex.org/A5101746251"
+    },
+    {
+      "name": "Yu Sui",
+      "institute": "Harbin Institute of Technology",
+      "papersCount": 1,
+      "openAlexId": "https://openalex.org/A5012290941"
     },
     {
       "name": "Yuanyuan Jin",
